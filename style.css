@@ -1,0 +1,36 @@
+body{
+    background-color: beige;
+}
+h1{
+    color: gold;
+    font-family: 'Alex Brush', cursive;
+    font-style: italic;
+    text-shadow: 2PX 2PX 4px gray;
+}
+h2{
+    color: brown;
+    font-family: sans-serif;
+     text-shadow: 2PX 2PX 4px yellow;
+}
+h3{
+    color: crimson;
+    font-family: bold;
+     text-shadow: 2PX 2PX 4px black;
+}
+.pakistan{
+    color: darkmagenta;
+    font-family: monospace;
+     text-shadow: 2PX 2PX 4px red;
+}
+.karachi{
+    color: olive;
+    font-family: 'Alex Brush', cursive;
+    font-style: oblique;
+     text-shadow: 2PX 2PX 4px rgb(9, 227, 93);
+}
+.islamabad{
+    color: indigo;
+     font-family: 'Alex Brush', cursive;
+    font-weight: lighter;
+     text-shadow: 2PX 2PX 4px rgb(186, 6, 241);
+}
